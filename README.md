@@ -56,7 +56,7 @@ android | kotlin | tailscale | remote-control | vpn
 
 ---
 
-### [Realme C55 Root Guide](https://github.com/Against-All-Odds-07/realme-c55-root-guide) — technical documentation
+### [Realme C55 Modding Guide](https://github.com/Against-All-Odds-07/realme-c55-modding-guide) — technical documentation
 deep dive into bootloader unlocking, avb verification, recovery flashing. basically "how to completely own your phone and why it's harder than it should be."
 
 **why it exists:** because detailed technical documentation on this stuff is hard to find, and i learned it the hard way.
