@@ -32,6 +32,19 @@ android | firmware | partition-manipulation | mediatek | python
 
 ---
 
+### [Wave Android](https://github.com/Against-All-Odds-07/Wave-android) — music & video player
+open-source android player built on YMusic V4. i gave it a crimson-and-black UI and added a floating RGB playback panel. it plays YouTube music and videos, with offline playback for supported downloads.
+
+**why it exists:** i wanted a player that looks the way i want and keeps playback controls within reach, even outside the app.
+
+```
+android | kotlin | jetpack-compose | media3 | ffmpeg
+```
+
+[download the APK](https://github.com/Against-All-Odds-07/Wave-android/releases)
+
+---
+
 ### [Ghidorah](https://github.com/Against-All-Odds-07/Ghidorah) — android app for remote device control
 android app built for remote device control over a Tailscale VPN. focused on secure, low-friction access and control between devices.
 
