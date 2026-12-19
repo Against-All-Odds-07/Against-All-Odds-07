@@ -2,8 +2,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:8B0000&height=200&section=header&text=Against%20All%20Odds&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Against All Odds"/>
 
-# Anonym
-
 **Reverse Engineering · Android Internals · Systems Security**
 
 *Just a guy trying to be in the top 1%.*
@@ -14,11 +12,13 @@
 
 ## Who am I?
 
-I'm a computer science student interested in what happens beneath the surface of software. I spend my time reverse engineering binaries, exploring Android firmware, building tools and learning how operating systems work.
+Just a guy who likes figuring out how things work.
 
-I enjoy taking things apart, understanding the underlying mechanisms and turning what I learn into practical open-source projects. My current focus is Rust, low-level programming and security research in authorized environments.
+I'm a CS student, but most of the stuff I enjoy learning happens outside the classroom. I like messing around with Android firmware, reversing binaries, building random tools and going down technical rabbit holes.
 
-Outside of that, I probably spend too much time daydreaming about the next project.
+Currently learning Rust and getting deeper into low-level programming. Still figuring things out as I go.
+
+Sometimes I build things because I need them. Sometimes just because I'm curious. And sometimes I spend more time daydreaming about a project than actually building it.
 
 ## Areas of interest
 
