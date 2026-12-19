@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:8B0000&height=200&section=header&text=Against%20All%20Odds&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Against All Odds"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Against%20All%20Odds&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Against All Odds"/>
 
 **Reverse Engineering · Android Internals · Systems Security**
 
@@ -44,7 +44,7 @@ Sometimes I build things because I need them. Sometimes just because I'm curious
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Ghidra-Binary%20Analysis-8B0000?style=flat-square" alt="Ghidra"/>
+<img src="https://img.shields.io/badge/Ghidra-Binary%20Analysis-2563EB?style=flat-square" alt="Ghidra"/>
 <img src="https://img.shields.io/badge/Radare2-Reverse%20Engineering-242424?style=flat-square" alt="Radare2"/>
 <img src="https://img.shields.io/badge/GDB-Debugging-242424?style=flat-square" alt="GDB"/>
 <img src="https://img.shields.io/badge/x64dbg-Debugging-242424?style=flat-square" alt="x64dbg"/>
@@ -55,8 +55,8 @@ Sometimes I build things because I need them. Sometimes just because I'm curious
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Against-All-Odds-07&show_icons=true&theme=dark&hide_border=true&title_color=c94040&icon_color=c94040" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Against-All-Odds-07&layout=compact&theme=dark&hide_border=true&title_color=c94040" alt="Repository language statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Against-All-Odds-07&show_icons=true&theme=dark&hide_border=true&title_color=60A5FA&icon_color=60A5FA" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Against-All-Odds-07&layout=compact&theme=dark&hide_border=true&title_color=60A5FA" alt="Repository language statistics"/>
 
 </div>
 
@@ -66,6 +66,6 @@ Sometimes I build things because I need them. Sometimes just because I'm curious
 
 *Hang on to your dreams, Chip. The future is built on dreams.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,100:8B0000&height=100&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=100&section=footer" alt=""/>
 
 </div>
