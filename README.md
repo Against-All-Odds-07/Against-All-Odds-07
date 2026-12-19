@@ -4,9 +4,7 @@
 
 **Reverse Engineering · Android Internals · Systems Security**
 
-*Just a guy trying to be in the top 1%.*
-
-*Life rewards the dodged, not the qualified.*
+<h2><strong>Life rewards the dodged, not the qualified.</strong></h2>
 
 </div>
 
