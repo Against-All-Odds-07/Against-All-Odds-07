@@ -6,7 +6,7 @@
 
 *Just a guy trying to be in the top 1%.*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1500&color=C94040&center=true&vCenter=true&width=480&lines=Understand+how+things+work.;Question+the+abstractions.;Build+something+better." alt="Understand, question, build"/>
+*Life rewards the dodged, not the qualified.*
 
 </div>
 
@@ -18,7 +18,7 @@ I'm a CS student, but most of the stuff I enjoy learning happens outside the cla
 
 Currently learning Rust and getting deeper into low-level programming. Still figuring things out as I go.
 
-Sometimes I build things because I need them. Sometimes just because I'm curious. And sometimes I spend more time daydreaming about a project than actually building it.
+Sometimes I build things because I need them. Sometimes just because I'm curious. And sometimes I just get lost in my own thoughts, daydreaming about pretty much anything.
 
 ## Areas of interest
 
