@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Against%20All%20Odds&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Against All Odds"/>
 
-**Reverse Engineering · Android Internals · Android & Windows App Development**
+**Reverse Engineering · Android Internals · Software Engineering**
 
 <h2><strong>Life rewards the dodged, not the qualified.</strong></h2>
 
