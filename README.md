@@ -8,13 +8,13 @@
 
 ## Who am I?
 
-Just a guy who likes figuring out how things work.
+Hello, friend.
 
-I'm a CS student, but most of the stuff I enjoy learning happens outside the classroom. I like messing around with Android firmware, reversing binaries, building random tools and going down technical rabbit holes.
+I'm a CS student. Most of what I find interesting isn't taught in a classroom. I like taking software apart, exploring Android internals and building things that I'd actually use.
 
-Currently learning Rust and getting deeper into low-level programming. Still figuring things out as I go.
+Lately, I've been learning Rust and getting into low-level programming. There's always something else to figure out.
 
-Sometimes I build things because I need them. Sometimes just because I'm curious. And sometimes I just get lost in my own thoughts, daydreaming about pretty much anything.
+When I'm not staring at a terminal, I'm probably somewhere in my own head.
 
 ## Areas of interest
 
