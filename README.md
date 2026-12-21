@@ -8,8 +8,6 @@
 
 ## Who am I?
 
-Hello, friend.
-
 I'm a CS student. Most of what I find interesting isn't taught in a classroom. I like taking software apart, exploring Android internals and building things that I'd actually use.
 
 Lately, I've been learning Rust and getting into low-level programming. There's always something else to figure out.
