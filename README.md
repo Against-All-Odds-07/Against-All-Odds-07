@@ -28,7 +28,6 @@ When I'm not staring at a terminal, I'm probably somewhere in my own head.
 | :--- | :--- |
 | [MTK-SuperBuilder](https://github.com/Against-All-Odds-07/MTK-SuperBuilder) | Tools for building and unpacking Android dynamic partition images. |
 | [Wave Android](https://github.com/Against-All-Odds-07/Wave-android) | Open-source music and video player with offline playback and floating controls. |
-| [Ghidorah](https://github.com/Against-All-Odds-07/Ghidorah) | Remote management of personally owned Android devices over a VPN. |
 | [Realme C55 Modding Guide](https://github.com/Against-All-Odds-07/realme-c55-modding-guide) | Technical documentation covering bootloader unlocking, AVB and firmware modification. |
 | [Reverse Engineering Writeups](https://github.com/Against-All-Odds-07/reverse-engineering-writeups) | Notes and solutions from CTF challenges and crackmes. |
 
