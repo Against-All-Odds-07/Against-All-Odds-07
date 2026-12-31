@@ -8,11 +8,13 @@
 
 ## Who am I?
 
-I'm a CS student. Most of what I find interesting isn't taught in a classroom. I like exploring Android internals, building things that I'd actually use and Day dreaming too.
+I've got a hunger to learn, an obsession with understanding how things work, and a tendency to explore things far beyond what I originally intended.
 
-Lately, I've been learning Rust and getting into low-level programming. There's always something else to figure out.
+I'm drawn to reverse engineering, cybersecurity, Android internals, and the world beneath the abstractions.
 
-When I'm not staring at a terminal, I'm probably somewhere in my own head.
+I take things apart, build things, make mistakes, and occasionally disappear down interesting rabbit holes.
+
+I don't know how far curiosity will take me. That's exactly why I keep going.
 
 ## Areas of interest
 
