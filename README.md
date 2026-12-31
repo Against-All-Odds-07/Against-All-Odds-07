@@ -8,13 +8,15 @@
 
 ## Who am I?
 
-Just guy have a hunger to learn, an obsession with understanding how things work, and a tendency to explore things far beyond what I originally intended.
+I'm someone with a hunger to learn and a quiet curiosity about the world around me.
 
-I'm drawn to reverse engineering, cybersecurity, Android internals, and the world beneath the abstractions.
+I spend a lot of time thinking, daydreaming, and questioning things I don't fully understand. Sometimes those thoughts turn into projects, sometimes they just lead to more questions.
 
-I take things apart, build things, make mistakes, and occasionally disappear down interesting rabbit holes.
+I'm particularly drawn to reverse engineering, cybersecurity, and Android internals. There's something fascinating about discovering the complexity behind things we take for granted every day.
 
-I don't know how far curiosity will take me. That's exactly why I keep going.
+I'm still figuring things out, both in technology and in life. I make mistakes, change my perspective, and learn a little more about myself along the way.
+
+I think what we choose to explore when nobody asks us to says a lot about who we are.
 
 ## Areas of interest
 
