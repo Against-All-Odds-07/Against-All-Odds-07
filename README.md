@@ -1,21 +1,15 @@
-<div align="center">
+<h2 align="center">
+  <a name="who-am-i"></a>
+  <img src="./assets/who-am-i.svg" width="100%" alt="Who am I? — Against All Odds. Inside, I am more." />
+</h2>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=200&section=header&text=Against%20All%20Odds&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Against All Odds"/>
+*I'm someone with a **hunger to learn** and a quiet curiosity about the world around me.*
 
-<h2><strong>Inside, I am more .</strong></h2>
+I spend a lot of time thinking, daydreaming, and questioning things I don't fully understand. Sometimes those thoughts turn into projects. Sometimes they just lead to more questions.
 
-</div>
-
-## Who am I?
-
-I'm someone with a hunger to learn and a quiet curiosity about the world around me.
-
-I spend a lot of time thinking, daydreaming, and questioning things I don't fully understand. Sometimes those thoughts turn into projects, sometimes they just lead to more questions.
-
-I'm particularly drawn to reverse engineering, cybersecurity, and Android internals. There's something fascinating about discovering the complexity behind things we take for granted every day.
+I'm particularly drawn to **reverse engineering**, **cybersecurity**, and **Android internals**. There's something fascinating about discovering the complexity behind things we take for granted every day.
 
 I'm still figuring things out, both in technology and in life. I make mistakes, change my perspective, and learn a little more about myself along the way.
-
 
 ## Areas of interest
 
