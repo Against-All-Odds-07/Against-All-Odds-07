@@ -8,7 +8,7 @@
 
 ## Who am I?
 
-I've got a hunger to learn, an obsession with understanding how things work, and a tendency to explore things far beyond what I originally intended.
+Just guy have a hunger to learn, an obsession with understanding how things work, and a tendency to explore things far beyond what I originally intended.
 
 I'm drawn to reverse engineering, cybersecurity, Android internals, and the world beneath the abstractions.
 
