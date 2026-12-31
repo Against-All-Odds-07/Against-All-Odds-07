@@ -16,7 +16,6 @@ I'm particularly drawn to reverse engineering, cybersecurity, and Android intern
 
 I'm still figuring things out, both in technology and in life. I make mistakes, change my perspective, and learn a little more about myself along the way.
 
-I think what we choose to explore when nobody asks us to says a lot about who we are.
 
 ## Areas of interest
 
